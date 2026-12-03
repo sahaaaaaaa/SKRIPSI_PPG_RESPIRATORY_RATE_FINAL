@@ -25,6 +25,4 @@ Repository ini berisi implementasi sistem estimasi laju pernapasan (*Respiratory
 - `testing_analysis/`: tempat hasil olahan pengujian.
 
 ## Catatan
-Script pelatihan menggunakan konfigurasi direktori lokal Windows yang perlu disesuaikan sebelum dijalankan. Dataset CapnoBase dan BIDMC tidak disertakan; pengguna harus memperoleh dataset sesuai ketentuan sumbernya. Log Serial Monitor mentah tidak disertakan.
-
 Repositori ini merupakan dokumentasi prototipe akademik dan bukan pengganti alat pemantauan klinis tersertifikasi.

@@ -1,0 +1,17 @@
+subject_id,condition,system_rr_bpm,ref_rr_bpm,rr_difference_bpm,rr_abs_error_bpm
+S01,Normal,16.6307,16.0,0.6307,0.6307
+S02,Normal,14.4445,14.0,0.4445,0.4445
+S03,Normal,18.3484,17.0,1.3484,1.3484
+S04,Normal,12.0241,14.0,-1.9759,1.9759
+S05,Normal,15.3034,15.0,0.3034,0.3034
+S01,After Walking,18.3484,18.0,0.3484,0.3484
+S02,After Walking,17.4459,16.0,1.4459,1.4459
+S03,After Walking,19.5054,18.0,1.5054,1.5054
+S04,After Walking,16.2403,19.0,-2.7597,2.7597
+S05,After Walking,18.6574,20.0,-1.3426,1.3426
+S01,After Running,21.6862,19.0,2.6862,2.6862
+S02,After Running,19.91,18.0,1.91,1.91
+S03,After Running,19.91,20.0,-0.09,0.09
+S04,After Running,15.2253,18.0,-2.7747,2.7747
+S05,After Running,19.91,17.0,2.91,2.91
+MAE KESELURUHAN,Semua kondisi,,,,1.498386666666667

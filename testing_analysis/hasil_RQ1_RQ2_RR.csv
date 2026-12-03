@@ -1,0 +1,2 @@
+n_paired_measurements,pearson_correlation_r,mean_system_rr_bpm,mean_reference_rr_bpm,mean_pair_rr_bpm,bias_bpm,MAE_bpm,sd_difference_bpm,loa_lower_95_bpm,loa_upper_95_bpm
+15,0.713683455227847,17.57266666666667,17.266666666666666,17.419666666666664,0.3060000000000006,1.498386666666667,1.8114896312940116,-3.244519677336262,3.856519677336263

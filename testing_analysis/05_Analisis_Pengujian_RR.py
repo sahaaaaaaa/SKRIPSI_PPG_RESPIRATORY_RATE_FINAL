@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Recalculate RR accuracy and Bland-Altman summaries from the published paired table.
 
 Usage:

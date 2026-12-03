@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """
 Generate a 65-feature Excel table from one already-preprocessed PPG window.
 
